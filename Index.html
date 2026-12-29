@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>FoodTok  </title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>  FoodTok</h1>
+<h2>Add a Post</h2>
+<input id="name" placeholder="Restaurant name"><br><br>
+<input id="image" placeholder="Image URL"><br><br>
+<input id="caption" placeholder="Caption"><br><br>
+<button onclick="addPost()">Post</button>
+  <div id="feed">
+<div class="post">
+  <h2>Local Bakery  </h2>
+  <video controls>
+    <source src="your-video.mp4" type="video/mp4">
+  </video>
+  <p>  Best croissant ever!</p>
+  <p>  5/5</p>
+  <button onclick="likePost(this)">  Like (<span>0</span>)</button>
+</div>
+
+
+    <!-- Post 1 -->
+    <div class="post">
+      <h2>McDonald's  </h2>
+      <img src="https://via.placeholder.com/300">
+      <p>  Super tasty fries!</p>
+      <p>  4/5</p>
+      <button onclick="likePost(this)">  Like (<span>0</span>)</button>
+    </div>
+
+    <!-- Post 2 -->
+    <div class="post">
+      <h2>Five Guys  </h2>
+      <img src="https://via.placeholder.com/300">
+      <p>  Big burgers, amazing!</p>
+      <p>  5/5</p>
+      <button onclick="likePost(this)">  Like (<span>0</span>)</button>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
