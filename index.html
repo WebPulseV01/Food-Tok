@@ -1,49 +1,75 @@
+
 <!DOCTYPE html>
 <html>
 <head>
-  <title>FoodTok  </title>
+  <title>FoodTok 🍟</title>
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-  <h1>  FoodTok</h1>
-<h2>Add a Post</h2>
-<input id="name" placeholder="Restaurant name"><br><br>
-<input id="image" placeholder="Image URL"><br><br>
-<input id="caption" placeholder="Caption"><br><br>
-<button onclick="addPost()">Post</button>
+
+  <h1>🍟 FoodTok</h1>
+
+  <h2>Add a Post</h2>
+
+  <input id="name" placeholder="Restaurant name"><br><br>
+  <input id="image" placeholder="Image URL"><br><br>
+  <input id="caption" placeholder="Caption"><br><br>
+
+  <button onclick="addPost()">Post</button>
+
   <div id="feed">
-<div class="post">
-  <h2>Local Bakery  </h2>
-  <video controls>
-    <source src="your-video.mp4" type="video/mp4">
-  </video>
-  <p>  Best croissant ever!</p>
-  <p>  5/5</p>
-  <button onclick="likePost(this)">  Like (<span>0</span>)</button>
-</div>
 
-
-    <!-- Post 1 -->
+    <!-- Bakery video -->
     <div class="post">
-      <h2>McDonald's  </h2>
-      <img src="https://via.placeholder.com/300">
-      <p>  Super tasty fries!</p>
-      <p>  4/5</p>
-      <button onclick="likePost(this)">  Like (<span>0</span>)</button>
+      <h2>Local Bakery 🥐</h2>
+      <video controls>
+        <source src="your-video.mp4" type="video/mp4">
+      </video>
+      <p>Best croissant ever!</p>
+      <p>⭐ 5/5</p>
+      <button onclick="likePost(this)">❤️ Like (<span>0</span>)</button>
     </div>
 
-    <!-- Post 2 -->
+    <!-- McDonald's -->
     <div class="post">
-      <h2>Five Guys  </h2>
-      <img src="https://via.placeholder.com/300">
-      <p>  Big burgers, amazing!</p>
-      <p>  5/5</p>
-      <button onclick="likePost(this)">  Like (<span>0</span>)</button>
+      <h2>McDonald's 🍟</h2>
+      <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=600" alt="French fries">
+      <p>Super tasty fries!</p>
+      <p>⭐ 4/5</p>
+      <button onclick="likePost(this)">❤️ Like (<span>0</span>)</button>
+    </div>
+
+    <!-- Five Guys -->
+    <div class="post">
+      <h2>Five Guys 🍔</h2>
+      <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600" alt="Burger">
+      <p>Big burgers, amazing!</p>
+      <p>⭐ 5/5</p>
+      <button onclick="likePost(this)">❤️ Like (<span>0</span>)</button>
+    </div>
+
+    <!-- Pizza -->
+    <div class="post">
+      <h2>Pizza Paradise 🍕</h2>
+      <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600" alt="Pizza">
+      <p>Pizza night is the best!</p>
+      <p>⭐ 5/5</p>
+      <button onclick="likePost(this)">❤️ Like (<span>0</span>)</button>
+    </div>
+
+    <!-- Dessert -->
+    <div class="post">
+      <h2>Sweet Dreams 🍓</h2>
+      <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=600" alt="Dessert">
+      <p>Something sweet to finish the day!</p>
+      <p>⭐ 5/5</p>
+      <button onclick="likePost(this)">❤️ Like (<span>0</span>)</button>
     </div>
 
   </div>
 
   <script src="script.js"></script>
+
 </body>
 </html>
-
