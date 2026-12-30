@@ -1,46 +1,51 @@
+
 function likePost(button) {
-
   let span = button.querySelector("span");
-
   let count = Number(span.textContent);
 
   count++;
 
   span.textContent = count;
-
 }
+
 function addPost() {
+  let name = document.getElementById("name").value.trim();
+  let image = document.getElementById("image").value.trim();
+  let caption = document.getElementById("caption").value.trim();
 
-  let name = document.getElementById("name").value;
-
-  let image = document.getElementById("image").value;
-
-  let caption = document.getElementById("caption").value;
-
-
+  if (!name || !image || !caption) {
+    alert("Please fill in all the boxes!");
+    return;
+  }
 
   let post = document.createElement("div");
-
   post.className = "post";
 
+  let heading = document.createElement("h2");
+  heading.textContent = "🍴 " + name;
 
+  let photo = document.createElement("img");
+  photo.src = image;
+  photo.alt = name;
 
-  post.innerHTML = `
+  let description = document.createElement("p");
+  description.textContent = caption;
 
-    <h2>${name}</h2>
+  let rating = document.createElement("p");
+  rating.textContent = "⭐ New food discovery!";
 
-    <img src="${image}">
+  let button = document.createElement("button");
+  button.innerHTML = "❤️ Like (<span>0</span>)";
 
-    <p>${caption}</p>
+  button.onclick = function() {
+    likePost(button);
+  };
 
-    <p>⭐ 5/5</p>
+  post.append(heading, photo, description, rating, button);
 
-    <button onclick="likePost(this)">❤️ Like (<span>0</span>)</button>
+  document.getElementById("feed").prepend(post);
 
-  `;
-
-
-
-  document.getElementById("feed").appendChild(post);
-
+  document.getElementById("name").value = "";
+  document.getElementById("image").value = "";
+  document.getElementById("caption").value = "";
 }
