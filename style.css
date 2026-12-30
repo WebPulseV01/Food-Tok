@@ -4,13 +4,57 @@ body {
   background-color: #FFF0E5;
   text-align: center;
   margin: 0;
+  color: #333;
 }
 
 h1 {
-  background-color: #222222;
+  background-color: #222;
   color: white;
   padding: 20px;
-  margin-top: 0;
+  margin: 0;
+  font-size: 32px;
+}
+
+.tagline {
+  color: #777;
+  font-size: 15px;
+}
+
+.add-post {
+  background: white;
+  padding: 20px;
+  margin: 20px auto;
+  width: 300px;
+  border-radius: 15px;
+  box-shadow: 0 3px 12px #00000015;
+}
+
+input {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 12px;
+  margin: 7px 0;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+button {
+  background-color: #ff5277;
+  color: white;
+  border: none;
+  padding: 11px 16px;
+  margin-top: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #e63d63;
+}
+
+.feed-title {
+  margin-top: 30px;
 }
 
 .post {
@@ -19,32 +63,40 @@ h1 {
   padding: 15px;
   width: 300px;
   border-radius: 15px;
-  box-shadow: 0 3px 12px #00000020;
+  box-shadow: 0 3px 12px #00000015;
+  text-align: left;
 }
 
-img, video {
-  width: 100%;
-  border-radius: 10px;
+.post h2 {
+  font-size: 20px;
 }
 
 .post img {
-  height: 220px;
+  width: 100%;
+  height: 230px;
   object-fit: cover;
+  border-radius: 10px;
 }
 
-button {
-  background-color: #ff5277;
-  color: white;
+.post iframe {
+  width: 100%;
+  height: 400px;
   border: none;
-  padding: 10px 15px;
-  margin-top: 10px;
-  border-radius: 8px;
-  cursor: pointer;
+  border-radius: 10px;
 }
 
-input {
-  padding: 10px;
-  border: 1px solid #ddd;
-  border-radius: 8px;
+.post p {
+  font-size: 14px;
+}
+
+.post button {
+  width: 100%;
+}
+
+@media (max-width: 400px) {
+  .post,
+  .add-post {
+    width: calc(100% - 50px);
+  }
 }
 
